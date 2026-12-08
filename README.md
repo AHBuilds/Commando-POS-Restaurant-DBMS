@@ -1,5 +1,5 @@
 # Commando-POS-Restaurant-DBMS
-**Commando POS** is a normalized MySQL relational database designed to power end-to-end restaurant operations—covering front-of-house point-of-sale (POS) order routing, split-tender billing, recipe-level food costing, vendor supply management, and employee timekeeping.
+**Commando POS** is a normalized MySQL relational database designed to power end-to-end restaurant operations, covering front-of-house point-of-sale (POS) order routing, split-tender billing, recipe-level food costing, vendor supply management, and employee timekeeping.
 
 ![Commando POS Entity Relationship Diagram](Diagram(s)/CommandoPOS-ERD.png)
 
